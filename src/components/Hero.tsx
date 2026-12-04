@@ -4,7 +4,7 @@ import "./Hero.css";
 
 const Hero = () => {
     const [text, setText] = useState("");
-    const fullText = "Fullstack Blockchain Developer";
+    const fullText = "Bitcoin Wallet Developer";
     const [index, setIndex] = useState(0);
 
     useEffect(() => {
@@ -29,9 +29,9 @@ const Hero = () => {
                         <span className="cursor">|</span>
                     </h2>
                     <p className="hero-description">
-                        Blockchain developer and security researcher actively
-                        building and securing high-performance infrastructure
-                        and EVM smart contracts.
+                        Rust developer focused on Bitcoin wallet tooling and
+                        the BDK ecosystem, with experience in EVM and NEAR
+                        smart contracts.
                     </p>
                     <div className="hero-buttons">
                         <div className="hero-social-links">
