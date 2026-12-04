@@ -82,6 +82,17 @@
     font-weight: 300;
 }
 
+.about-card ul li a {
+    color: var(--text-primary);
+    text-decoration: underline;
+    text-decoration-color: var(--border-color);
+    text-underline-offset: 3px;
+}
+
+.about-card ul li a:hover {
+    text-decoration-color: currentColor;
+}
+
 /* Responsive */
 @media (max-width: 768px) {
     .about {

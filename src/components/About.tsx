@@ -30,116 +30,134 @@ const About = () => {
             <div className="container">
                 <h2 className="section-title">About Me</h2>
                 <p className="section-subtitle">
-                    Systems engineer with a fullstack background
+                    Rust engineer focused on Bitcoin wallet infrastructure and BDK
                 </p>
 
                 <div className="about-content">
                     <div className="about-intro">
                         <p>
-                            I started out as a fullstack developer, building web
-                            apps and APIs across Typescript/Javascript
-                            frameworks. Over time my interests shifted toward
-                            lower-level systems and I made the deliberate move into
-                            systems engineering.
+                            I started in full-stack development, building web
+                            apps and APIs, then deliberately moved toward
+                            systems engineering and Rust.
                         </p>
                         <p>
-                            Today I focus on building secure, high-performance
-                            infrastructure in Rust including backend services and
-                            RESTful APIs with Axum, and smart contracts on NEAR
-                            Protocol and Solidity-based EVM chains. I'm also making
-                            effort towards gaining knowledge towards hardware side
-                            of the stack in the near future.
+                            My current direction is Bitcoin wallet development:
+                            building reliable tooling around BDK with attention
+                            to transaction safety, network correctness, wallet
+                            persistence, and PSBT handling. I contribute
+                            upstream through pull requests, code reviews, and
+                            issues, while also building projects across the BDK
+                            ecosystem.
                         </p>
                     </div>
 
                     <div className="about-grid">
                         <div className="about-card">
-                            <h3>Systems &amp; Infrastructure</h3>
-                            <ul>
-                                <li>
-                                    Building high-performance, memory-safe
-                                    backend services in Rust
-                                </li>
-                                <li>
-                                    Designing RESTful APIs with Axum including type-safe
-                                    routing, middleware, Logging, and async handlers
-                                </li>
-                                <li>
-                                    Applying systems-level thinking to
-                                    concurrency, resource management, and fault
-                                    tolerance
-                                </li>
-                                <li>
-                                    Transitioning fullstack patterns into
-                                    low-level, production-grade infrastructure
-                                </li>
-                            </ul>
-                        </div>
-
-                        <div className="about-card">
-                            <h3>Blockchain &amp; Smart Contracts</h3>
-                            <ul>
-                                <li>
-                                    Developing and auditing Solidity contracts
-                                    on EVM-compatible networks
-                                </li>
-                                <li>
-                                    Developing and auditing smart contracts in Rust
-                                    for the NEAR Protocol
-                                </li>
-                                <li>
-                                    Bridging on-chain logic with performant
-                                    off-chain Axum backend services
-                                </li>
-                                <li>
-                                    Building decentralized protocols with an
-                                    emphasis on security and efficiency
-                                </li>
-                            </ul>
-                        </div>
-
-                        <div className="about-card">
-                            <h3>Background</h3>
-                            <ul>
-                                <li>
-                                    Started in fullstack development: React,
-                                    Nextjs, ElysiaJS, React-Native, REST, databases
-                                </li>
-                                <li>
-                                    Shifted focus to systems engineering and
-                                    Rust and Solidity as a primary language
-                                </li>
-                                <li>
-                                    Electrical/Electronics Engineering background
-                                    with hardware-level context
-                                </li>
-                                {/*<li>
-                                    Long-term goal: embedded systems and
-                                    low-level firmware engineering
-                                </li>*/}
-                            </ul>
-                        </div>
-
-                        <div className="about-card">
                             <h3>Current Focus</h3>
                             <ul>
                                 <li>
-                                    Axum-based backend architecture including async
-                                    Rust, tower middleware, structured error and log
-                                    handling
+                                    Developing Rust-based Bitcoin wallet and CLI
+                                    tooling with BDK
                                 </li>
                                 <li>
-                                    NEAR Protocol smart contracts in Rust including
-                                    storage, cross-contract calls, and security
-                                    patterns
+                                    Improving transaction creation, network
+                                    validation, signing, and PSBT error handling
                                 </li>
                                 <li>
-                                    Solidity contract development on EVM
+                                    Exploring wallet persistence and backend
+                                    integrations across the BDK ecosystem
+                                </li>
+                                <li>
+                                    Building careful, dependable infrastructure
+                                    for Bitcoin applications
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div className="about-card">
+                            <h3>BDK Open-Source Contributions</h3>
+                            <ul>
+                                <li>
+                                    PRs: merged{" "}
+                                    <a href="https://github.com/bitcoindevkit/bdk-cli/pull/367" target="_blank" rel="noopener noreferrer">
+                                        backend scan validation
+                                    </a>{" "}
+                                    and{" "}
+                                    <a href="https://github.com/bitcoindevkit/bdk-cli/pull/363" target="_blank" rel="noopener noreferrer">
+                                        PSBT error handling
+                                    </a>
+                                    ; open work on{" "}
+                                    <a href="https://github.com/bitcoindevkit/bdk-cli/pull/370" target="_blank" rel="noopener noreferrer">
+                                        network-safe recipients
+                                    </a>{" "}
+                                    and{" "}
+                                    <a href="https://github.com/bitcoindevkit/bdk-cli/pull/376" target="_blank" rel="noopener noreferrer">
+                                        REPL persistence
+                                    </a>
+                                </li>
+                                <li>
+                                    Code reviews on{" "}
+                                    <a href="https://github.com/bitcoindevkit/bdk-cli/pull/393" target="_blank" rel="noopener noreferrer">
+                                        chunked Bitcoin Core RPC responses
+                                    </a>
+                                    ,{" "}
+                                    <a href="https://github.com/bitcoindevkit/bdk-cli/pull/378" target="_blank" rel="noopener noreferrer">
+                                        Taproot compilation
+                                    </a>
+                                    , and{" "}
+                                    <a href="https://github.com/bitcoindevkit/bdk-cli/pull/377" target="_blank" rel="noopener noreferrer">
+                                        wallet network safety
+                                    </a>
+                                </li>
+                                <li>
+                                    Issues raised on{" "}
+                                    <a href="https://github.com/bitcoindevkit/bdk-cli/issues/395" target="_blank" rel="noopener noreferrer">
+                                        mainnet warning behavior
+                                    </a>
+                                    ,{" "}
+                                    <a href="https://github.com/bitcoindevkit/bdk-cli/issues/394" target="_blank" rel="noopener noreferrer">
+                                        minimum output values
+                                    </a>
+                                    , and{" "}
+                                    <a href="https://github.com/bitcoindevkit/bdk/issues/2476" target="_blank" rel="noopener noreferrer">
+                                        shared wallet configuration
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div className="about-card">
+                            <h3>Broader Blockchain Experience</h3>
+                            <ul>
+                                <li>
+                                    Solidity smart contracts on EVM-compatible
                                     networks
                                 </li>
                                 <li>
-                                    Open source contributions in the Rust and
-                                    blockchain space
+                                    Rust smart contracts and backend services
+                                    for NEAR Protocol
+                                </li>
+                                <li>
+                                    Full-stack applications, APIs, and
+                                    off-chain services
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div className="about-card">
+                            <h3>Engineering Background</h3>
+                            <ul>
+                                <li>
+                                    Full-stack experience with React, Next.js,
+                                    TypeScript, REST APIs, and databases
+                                </li>
+                                <li>
+                                    Systems engineering in Rust, with a focus on
+                                    reliability and correctness
+                                </li>
+                                <li>
+                                    Electrical and electronics engineering
+                                    background
                                 </li>
                             </ul>
                         </div>
@@ -147,9 +165,9 @@ const About = () => {
 
                     <div className="about-cta">
                         <p className="about-cta-lead">
-                            Most of what I build lives in the open. Rust
-                            services, NEAR contracts and EVM experiments. if I'm
-                            working on it, it's probably on GitHub.
+                            Most of my current work centers on Rust, Bitcoin
+                            wallets, and the BDK ecosystem. Follow my open-source
+                            work on GitHub.
                         </p>
                         <a
                             href="https://github.com/emma31-dev"
